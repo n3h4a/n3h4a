@@ -14,7 +14,7 @@
 
 I'm a 3rd-year IT undergrad, graduating in 2028. I pick projects that force me into the parts tutorials skip: data that has to stay private, inputs that arrive messy, work too slow for a web request, and an AI that will sometimes be wrong.
 
-So far that's meant a medical-records app that reads lab reports without ever interpreting them, an exam scheduler that plans a whole university's exams in under 200 ms, and a data pipeline that tests its own numbers. Every project comes with its decision records, its bug log, and a way to re-measure each claim it makes.
+So far that's meant a medical-records app that reads lab reports without ever interpreting them, an exam scheduler that plans a whole university's exams in under 200 ms, a data pipeline that tests its own numbers, and a tool that catches fake used-car listings before buyers see them. I've also started contributing to open source, beginning with Databricks' migration toolkit. Every project comes with its decision records, its bug log, and a way to re-measure each claim it makes.
 
 Off the clock I'm reading, [writing on Medium](https://medium.com/@nehakaramchandanii), or coding with music on loop. That's probably why one of my projects turned into a study of what makes a hit song last.
 
@@ -42,6 +42,19 @@ Off the clock I'm reading, [writing on Medium](https://medium.com/@nehakaramchan
 
 **[What Makes a Global Top 50 Hit Last?](https://github.com/n3h4a/spotify-powerbi-dashboard)** takes 18 months of daily charts through a bronze → silver → gold pipeline into a star schema. It answers nine business questions with significance tests, and its model predicts a song's chart life from the first week. A leakage test rebuilds the warehouse with future days added to prove that no feature peeks ahead. There's a [**live dashboard**](https://n3h4a.github.io/spotify-powerbi-dashboard/) too.
 <br><sub>Python · DuckDB · SQL · scikit-learn · statsmodels · Power BI (TMDL, 40 DAX measures) · GitHub Actions</sub>
+
+<br>
+
+<a href="https://n3h4a.github.io/listing-trust-score/"><img src="assets/trust-score-certificate.svg" width="100%" alt="Listing inspection certificate: trained on 4,340 CarDekho listings, 15.2% median price error, R² 0.895, 65 tests; a clean listing scores 100, a phantom listing 0"></a>
+
+**[Listing Trust Score](https://github.com/n3h4a/listing-trust-score)** gives every used-car listing a score out of 100 the moment it's posted, and says why. It checks the asking price against a fair-price model trained on 4,340 real CarDekho listings, whether the odometer fits the car's age, whether another dealer already lists the same registration, and whether the RC is there. Across the dataset, Trustmark dealers' listings were flagged **0%** of the time, against **6.1%** for individual sellers. Try it in the [**live demo**](https://n3h4a.github.io/listing-trust-score/): the browser version runs the same model as the Java service, and a build check fails if the two ever price a car differently.
+<br><sub>Java 21 · Spring Boot 3.5 · PostgreSQL · Flyway · Apache Commons Math · Testcontainers · GitHub Pages · <a href="https://github.com/n3h4a/listing-trust-score#the-fair-price-model">model card</a></sub>
+
+---
+
+## 🔧 open source
+
+**[databrickslabs/lakebridge#2713](https://github.com/databrickslabs/lakebridge/pull/2713)**: a fix for Databricks' migration toolkit (Lakebridge). When it checked that a migrated table matched its Azure Synapse or SQL Server source, it cast text keys to `NVARCHAR` with no length, which T-SQL reads as 30 characters. Every longer value was cut off and reported as a mismatch, even when the data had migrated correctly. The fix gives these types an explicit length that still works on Synapse columnstore tables, with tests that reproduce the bug. *Open, under review.*
 
 ### 💿 b-sides
 
@@ -91,6 +104,7 @@ Off the clock I'm reading, [writing on Medium](https://medium.com/@nehakaramchan
 - **Every test passed and every document failed.** Java's HTTP client sent an HTTP/2 upgrade header, and the Python service rejected every upload. The test doubles didn't care. Now CI boots the whole Docker stack on every push.
 - **A bug you'd never see in a demo.** With two backend instances running, one could "rescue" a job the other was still working on. A row lock and an ownership check fixed it.
 - **I once quoted a coverage number measured on the wrong machine.** That's why Medfold has a script that re-checks every number in its README.
+- **Thirty characters.** In T-SQL, `CAST(x AS NVARCHAR)` quietly means `NVARCHAR(30)`. That one default made Databricks' migration checker report correct Synapse data as mismatched. [My first open-source PR](https://github.com/databrickslabs/lakebridge/pull/2713) fixes it.
 - **Unrelated, but SQL found it:** on 21 Apr 2024, Taylor Swift held **30 of the 50** spots on the Global Top 50.
 
 </details>

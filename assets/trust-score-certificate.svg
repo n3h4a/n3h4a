@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-labelledby="t d">
+  <title id="t">Listing Trust Score inspection certificate</title>
+  <desc id="d">Listing Trust Score scores every used-car listing out of 100 when it is posted: price against a fair-price model trained on 4,340 CarDekho listings (median error 15.2%, R² 0.895 on unseen listings), odometer, duplicate registration, RC and dealer record. 65 tests. Live demo in the browser.</desc>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .lbl  { fill: #5b7083; font-size: 10.5px; letter-spacing: 1.3px; font-weight: 700; }
+    .val  { fill: #0f2a3d; font-size: 14.5px; font-weight: 600; }
+    .chk  { fill: #2c4152; font-size: 12.5px; }
+  </style>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#d9e8f0" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- paper -->
+  <rect x="1" y="1" width="838" height="298" rx="12" fill="#f4fafc" stroke="#b9d3df" stroke-width="2"/>
+  <rect x="1" y="1" width="838" height="298" rx="12" fill="url(#grid)" opacity="0.7"/>
+  <rect x="1" y="1" width="838" height="10" rx="5" fill="#0f6e8c"/>
+  <rect x="1" y="6" width="838" height="5" fill="#0f6e8c"/>
+
+  <g class="sans">
+    <text x="36" y="48" fill="#0f6e8c" font-size="19" font-weight="800" letter-spacing="3">LISTING INSPECTION CERTIFICATE</text>
+    <text x="36" y="68" fill="#5b7083" font-size="12" letter-spacing="0.4">Listing Trust Score  ·  github.com/n3h4a/listing-trust-score</text>
+    <line x1="36" y1="82" x2="600" y2="82" stroke="#b9d3df"/>
+
+    <!-- number plate -->
+    <g transform="translate(36 96)">
+      <rect width="196" height="40" rx="6" fill="#ffffff" stroke="#1b1b1b" stroke-width="2"/>
+      <rect x="2" y="2" width="22" height="36" rx="4" fill="#1d4ed8"/>
+      <text x="13" y="30" fill="#ffffff" font-size="8" font-weight="800" text-anchor="middle">IND</text>
+      <circle cx="13" cy="13" r="5" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+      <text x="110" y="28" class="mono" fill="#1b1b1b" font-size="19" font-weight="800" text-anchor="middle" letter-spacing="1.5">RJ14 CX 4821</text>
+    </g>
+    <text x="252" y="108" class="lbl">TRAINED ON</text>
+    <text x="252" y="128" class="val">4,340 real CarDekho listings</text>
+    <text x="470" y="108" class="lbl">PRICE ERROR</text>
+    <text x="470" y="128" class="val mono" fill="#0f6e8c">15.2% · R² 0.895</text>
+
+    <text x="36" y="166" class="lbl">CHECKED AT POSTING</text>
+    <text x="36" y="186" class="chk">✓ asking price vs fair price<tspan dx="16">✓ odometer for the car's age</tspan><tspan dx="16">✓ same RC at another dealer</tspan></text>
+    <text x="36" y="204" class="chk">✓ RC, insurance, service record<tspan dx="16">✓ dealer's pending RC transfers and complaints</tspan></text>
+
+    <line x1="36" y1="222" x2="600" y2="222" stroke="#b9d3df"/>
+    <text x="36" y="242" class="lbl">ENGINE</text>
+    <text x="36" y="262" class="val">Java 21 · Spring Boot · PostgreSQL · 65 tests</text>
+    <text x="36" y="282" fill="#0f6e8c" font-size="12.5" font-weight="700">▶ live demo: n3h4a.github.io/listing-trust-score</text>
+
+    <!-- score gauge -->
+    <g transform="translate(712 132)">
+      <circle r="62" fill="#ffffff" stroke="#d9e8f0" stroke-width="12"/>
+      <circle r="62" fill="none" stroke="#0aac23" stroke-width="12" stroke-linecap="round" stroke-dasharray="389.6" stroke-dashoffset="0" transform="rotate(-90)"/>
+      <text y="12" fill="#0f2a3d" font-size="40" font-weight="800" text-anchor="middle">100</text>
+      <text y="34" fill="#5b7083" font-size="11" text-anchor="middle">out of 100</text>
+      <rect x="-46" y="80" width="92" height="24" rx="12" fill="#e3f6e6"/>
+      <text y="97" fill="#006c10" font-size="12.5" font-weight="800" text-anchor="middle" letter-spacing="1">✓ TRUSTED</text>
+    </g>
+
+    <!-- high-risk stamp -->
+    <g transform="translate(700 266) rotate(-6)" opacity="0.88">
+      <rect x="-72" y="-20" width="170" height="38" rx="6" fill="none" stroke="#dc3c3d" stroke-width="2.5"/>
+      <text x="13" y="-3" fill="#dc3c3d" font-size="13" font-weight="900" text-anchor="middle" letter-spacing="2">HIGH RISK · 0</text>
+      <text x="13" y="12" fill="#dc3c3d" font-size="8.5" font-weight="700" text-anchor="middle" letter-spacing="0.8">PHANTOM · 53% BELOW MARKET</text>
+    </g>
+  </g>
+</svg>
