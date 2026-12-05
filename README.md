@@ -60,12 +60,12 @@ Off the clock I'm reading, [writing on Medium](https://medium.com/@nehakaramchan
 
 <p align="center">
   <a href="https://github.com/n3h4a/sql-data-warehouse-project"><img src="assets/warehouse-podium.svg" width="49%" alt="SQL data warehouse: bronze, silver and gold layers drawn as a medal podium"></a>
-  <a href="https://github.com/n3h4a/dsa-practise"><img src="assets/dsa-receipt.svg" width="49%" alt="DSA in Java receipt: 90 problems across 13 patterns"></a>
+  <a href="https://github.com/n3h4a/dsa-practise"><img src="assets/dsa-receipt.svg" width="49%" alt="DSA in Java receipt: 191 problems across 19 patterns"></a>
 </p>
 
 **[SQL Data Warehouse](https://github.com/n3h4a/sql-data-warehouse-project)**: ERP and CRM data moves bronze → silver → gold into a star schema in SQL Server, with ETL procedures, quality checks and 13 analytics reports.
 
-**[DSA in Java](https://github.com/n3h4a/dsa-practise)**: 90 solutions sorted by the pattern behind them, not by problem number. Each states its approach and complexity, and CI compiles all of them on every push.
+**[DSA in Java](https://github.com/n3h4a/dsa-practise)**: 191 solutions sorted by the 19 patterns behind them, not by problem number. Each states its approach and complexity, and CI compiles all of them on every push.
 
 ---
 
