@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nehakaramchandani/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://drive.google.com/file/d/1Wn0S8QGpAZx_U4xaSKsXx1PFyGHzvjZd/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-FF8FAB?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"></a>
+  <a href="https://drive.google.com/file/d/1hrcGe6VEofoWcna1qBslu7yrozCAJ2bC/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-FF8FAB?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"></a>
   <a href="https://medium.com/@nehakaramchandanii"><img src="https://img.shields.io/badge/Medium-14121F?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
   <a href="https://leetcode.com/u/n3haaaaaaaaaaa/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=14121F" alt="LeetCode"></a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nehakaramchandani2005@gmail.com"><img src="https://img.shields.io/badge/Email-7EE8C7?style=for-the-badge&logo=gmail&logoColor=14121F" alt="Email"></a>
@@ -122,7 +122,7 @@ Off the clock I'm reading, [writing on Medium](https://medium.com/@nehakaramchan
   <sub><code>neha@n3h4a:~$ exit</code></sub><br>
   <sub>Every number on this page is measured in the repo it links to. The README itself isn't unit-tested… yet.</sub><br><br>
   <a href="https://www.linkedin.com/in/nehakaramchandani/">LinkedIn</a> ·
-  <a href="https://drive.google.com/file/d/1Wn0S8QGpAZx_U4xaSKsXx1PFyGHzvjZd/view?usp=drive_link">Resume</a> ·
+  <a href="https://drive.google.com/file/d/1hrcGe6VEofoWcna1qBslu7yrozCAJ2bC/view?usp=sharing">Resume</a> ·
   <a href="https://medium.com/@nehakaramchandanii">Medium</a><br>
   <sub>class of 2028 · open to data, backend &amp; SWE roles</sub>
 </p>
