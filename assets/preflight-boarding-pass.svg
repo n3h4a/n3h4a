@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img" aria-labelledby="t d">
+  <title id="t">AppExchange Preflight boarding pass</title>
+  <desc id="d">AppExchange Preflight checks Apex before the Salesforce AppExchange security review: 11 rules, tested on 350,298 lines of real Apex with 54 of 54 sampled findings correct, NPSP scanned in under a second, and a live demo that runs in the browser.</desc>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .lbl  { fill: #6b7a90; font-size: 10px; letter-spacing: 1.4px; font-weight: 700; }
+    .val  { fill: #0d1b2e; font-size: 15px; font-weight: 700; }
+    .big  { fill: #0d1b2e; font-size: 28px; font-weight: 800; letter-spacing: 0.5px; }
+  </style>
+  <defs>
+    <mask id="notch">
+      <rect width="840" height="260" fill="#fff"/>
+      <circle cx="610" cy="0" r="14" fill="#000"/>
+      <circle cx="610" cy="260" r="14" fill="#000"/>
+    </mask>
+  </defs>
+
+  <g mask="url(#notch)">
+    <rect x="1" y="1" width="838" height="258" rx="14" fill="#ffffff" stroke="#cfd8e3" stroke-width="2"/>
+    <rect x="1" y="1" width="838" height="46" rx="14" fill="#0b6bcb"/>
+    <rect x="1" y="30" width="838" height="17" fill="#0b6bcb"/>
+  </g>
+  <line x1="610" y1="18" x2="610" y2="242" stroke="#cfd8e3" stroke-width="2" stroke-dasharray="6 6"/>
+
+  <g class="sans">
+    <!-- header -->
+    <path d="M30 31h19v2H30zM50 22.5c0-.8-.7-1.4-1.5-1.3L43 22l-6.6-6.6-1.8.6 3.6 6.9-5 .8-2.3-1.8-1.4.4 2.2 4c.2.4.7.6 1.2.5L48.5 24c.9-.2 1.5-.8 1.5-1.5z" fill="#ffffff"/>
+    <text x="60" y="31" fill="#ffffff" font-size="15" font-weight="800" letter-spacing="2.5">BOARDING PASS · APPEXCHANGE PREFLIGHT</text>
+    <text x="628" y="31" fill="#ffffff" font-size="12" font-weight="700" letter-spacing="1.5">CLEARED FOR REVIEW</text>
+
+    <!-- route -->
+    <text x="30" y="80" class="lbl">FROM</text>
+    <text x="30" y="112" class="big">PULL REQUEST</text>
+    <text x="282" y="105" fill="#0b6bcb" font-size="20">✈</text>
+    <text x="322" y="80" class="lbl">TO</text>
+    <text x="322" y="112" class="big">APPEXCHANGE</text>
+
+    <!-- details -->
+    <text x="30" y="150" class="lbl">GATE</text>
+    <text x="30" y="170" class="val">Security review</text>
+    <text x="180" y="150" class="lbl">CHECKS</text>
+    <text x="180" y="170" class="val mono">PF001 – PF011</text>
+    <text x="340" y="150" class="lbl">TESTED ON</text>
+    <text x="340" y="170" class="val">350,298 lines of Apex</text>
+
+    <text x="30" y="204" class="lbl">CARGO SCREENED</text>
+    <text x="30" y="224" fill="#2c3a4d" font-size="12.5">SOQL injection · sharing · CRUD/FLS · secrets · http:// · queries &amp; DML in loops</text>
+    <text x="30" y="244" fill="#0b6bcb" font-size="12" font-weight="700">▶ live demo: n3h4a.github.io/appexchange-preflight</text>
+
+    <!-- stub -->
+    <text x="628" y="80" class="lbl">PRECISION</text>
+    <text x="628" y="112" fill="#006c10" font-size="30" font-weight="800">54/54</text>
+    <text x="628" y="128" fill="#6b7a90" font-size="11">sampled findings correct</text>
+    <text x="628" y="158" class="lbl">NPSP SCANNED IN</text>
+    <text x="628" y="180" class="val mono">&lt; 1 second</text>
+    <!-- barcode -->
+    <g fill="#0d1b2e">
+      <rect x="628" y="200" width="3" height="36"/><rect x="634" y="200" width="1.5" height="36"/><rect x="638" y="200" width="4" height="36"/>
+      <rect x="645" y="200" width="1.5" height="36"/><rect x="649" y="200" width="3" height="36"/><rect x="655" y="200" width="1.5" height="36"/>
+      <rect x="659" y="200" width="4" height="36"/><rect x="666" y="200" width="2" height="36"/><rect x="671" y="200" width="1.5" height="36"/>
+      <rect x="675" y="200" width="3" height="36"/><rect x="681" y="200" width="4" height="36"/><rect x="688" y="200" width="1.5" height="36"/>
+      <rect x="692" y="200" width="3" height="36"/><rect x="698" y="200" width="1.5" height="36"/><rect x="702" y="200" width="4" height="36"/>
+      <rect x="709" y="200" width="2" height="36"/><rect x="714" y="200" width="3" height="36"/><rect x="720" y="200" width="1.5" height="36"/>
+      <rect x="724" y="200" width="4" height="36"/><rect x="731" y="200" width="1.5" height="36"/><rect x="735" y="200" width="3" height="36"/>
+      <rect x="741" y="200" width="2" height="36"/><rect x="746" y="200" width="4" height="36"/><rect x="753" y="200" width="1.5" height="36"/>
+      <rect x="757" y="200" width="3" height="36"/><rect x="763" y="200" width="1.5" height="36"/><rect x="767" y="200" width="4" height="36"/>
+      <rect x="774" y="200" width="2" height="36"/><rect x="779" y="200" width="3" height="36"/><rect x="785" y="200" width="1.5" height="36"/>
+      <rect x="789" y="200" width="4" height="36"/><rect x="796" y="200" width="1.5" height="36"/><rect x="800" y="200" width="3" height="36"/>
+      <rect x="806" y="200" width="1.5" height="36"/>
+    </g>
+  </g>
+</svg>

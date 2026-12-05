@@ -14,7 +14,7 @@
 
 I'm a 3rd-year IT undergrad, graduating in 2028. I pick projects that force me into the parts tutorials skip: data that has to stay private, inputs that arrive messy, work too slow for a web request, and an AI that will sometimes be wrong.
 
-So far that's meant a medical-records app that reads lab reports without ever interpreting them, an exam scheduler that plans a whole university's exams in under 200 ms, a data pipeline that tests its own numbers, and a tool that catches fake used-car listings before buyers see them. I've also started contributing to open source, beginning with Databricks' migration toolkit. Every project comes with its decision records, its bug log, and a way to re-measure each claim it makes.
+So far that's meant a medical-records app that reads lab reports without ever interpreting them, an exam scheduler that plans a whole university's exams in under 200 ms, a data pipeline that tests its own numbers, a tool that catches fake used-car listings before buyers see them, and a scanner that finds what would fail Salesforce's AppExchange security review. I've also started contributing to open source, beginning with Databricks' migration toolkit. Every project comes with its decision records, its bug log, and a way to re-measure each claim it makes.
 
 Off the clock I'm reading, [writing on Medium](https://medium.com/@nehakaramchandanii), or coding with music on loop. That's probably why one of my projects turned into a study of what makes a hit song last.
 
@@ -49,6 +49,13 @@ Off the clock I'm reading, [writing on Medium](https://medium.com/@nehakaramchan
 
 **[Listing Trust Score](https://github.com/n3h4a/listing-trust-score)** gives every used-car listing a score out of 100 the moment it's posted, and says why. It checks the asking price against a fair-price model trained on 4,340 real CarDekho listings, whether the odometer fits the car's age, whether another dealer already lists the same registration, and whether the RC is there. Across the dataset, Trustmark dealers' listings were flagged **0%** of the time, against **6.1%** for individual sellers. Try it in the [**live demo**](https://n3h4a.github.io/listing-trust-score/): the browser version runs the same model as the Java service, and a build check fails if the two ever price a car differently.
 <br><sub>Java 21 · Spring Boot 3.5 · PostgreSQL · Flyway · Apache Commons Math · Testcontainers · GitHub Pages · <a href="https://github.com/n3h4a/listing-trust-score#the-fair-price-model">model card</a></sub>
+
+<br>
+
+<a href="https://github.com/n3h4a/appexchange-preflight"><img src="assets/preflight-boarding-pass.svg" width="100%" alt="AppExchange Preflight boarding pass: 11 checks, tested on 350,298 lines of Apex, 54 of 54 sampled findings correct, NPSP scanned in under a second"></a>
+
+**[AppExchange Preflight](https://github.com/n3h4a/appexchange-preflight)** finds the Apex code that fails Salesforce's AppExchange security review, before you submit. It catches SOQL injection by following user input from method parameters into dynamic queries. It also catches classes that ignore sharing, code that skips the user's permissions, secrets in code, and queries or DML inside loops, and explains each fix in plain words. It runs as a CLI, as a GitHub Action that annotates pull requests through SARIF, and in a [**live demo**](https://n3h4a.github.io/appexchange-preflight/): the same Java code compiled to JavaScript with TeaVM, checked byte-for-byte against the JVM build. I tested it on 350,000 lines of open-source Apex, including NPSP, then fixed the 11 false-alarm patterns that showed up. 54 of 54 sampled findings are now correct.
+<br><sub>Java 21 · zero runtime dependencies · TeaVM · SARIF · GitHub Actions · <a href="https://github.com/n3h4a/appexchange-preflight/blob/main/docs/EVALUATION.md">evaluation</a> · <a href="https://github.com/n3h4a/appexchange-preflight/blob/main/docs/DESIGN.md">design decisions</a></sub>
 
 ---
 
