@@ -45,6 +45,13 @@ Off the clock I'm reading, [writing on Medium](https://medium.com/@nehakaramchan
 
 <br>
 
+<a href="https://github.com/n3h4a/nostro-recon"><img src="assets/nostro-recon-statement.svg" width="100%" alt="Nostro Recon reconciliation slip: statement minus ledger equals the open breaks, 0.00 unexplained; 100% precision on 183,608 held-out matches; 20,000 payments in 0.7 seconds"></a>
+
+**[Nostro Recon](https://github.com/n3h4a/nostro-recon)** reconciles a correspondent bank's statement (ISO 20022 camt.053 or SWIFT MT940) against the bank's own ledger. It matches entries in five passes, from exact references down to typo'd references, deducted bank charges and bulk settlements. Whatever is left becomes a break with an owner, an age and a next step. Then it proves the open breaks account for the whole difference, to the cent. I scored it against generated days with known answers and kept the final seeds untouched until the end: **100%** precision and recall on 405,928 held-out entries, and a 20,000-payment day in 0.7 s. It runs as an end-of-day CLI and as a [**live dashboard**](https://n3h4a.github.io/nostro-recon/) in the browser.
+<br><sub>Java 21 · zero runtime dependencies · ISO 20022 · SWIFT MT940 · TeaVM · GitHub Actions · <a href="https://github.com/n3h4a/nostro-recon/blob/main/docs/EVALUATION.md">evaluation</a> · <a href="https://github.com/n3h4a/nostro-recon/blob/main/docs/DOMAIN.md">reconciliation explained</a></sub>
+
+<br>
+
 <a href="https://n3h4a.github.io/listing-trust-score/"><img src="assets/trust-score-certificate.svg" width="100%" alt="Listing inspection certificate: trained on 4,340 CarDekho listings, 15.2% median price error, R² 0.895, 65 tests; a clean listing scores 100, a phantom listing 0"></a>
 
 **[Listing Trust Score](https://github.com/n3h4a/listing-trust-score)** gives every used-car listing a score out of 100 the moment it's posted, and says why. It checks the asking price against a fair-price model trained on 4,340 real CarDekho listings, whether the odometer fits the car's age, whether another dealer already lists the same registration, and whether the RC is there. Across the dataset, Trustmark dealers' listings were flagged **0%** of the time, against **6.1%** for individual sellers. Try it in the [**live demo**](https://n3h4a.github.io/listing-trust-score/): the browser version runs the same model as the Java service, and a build check fails if the two ever price a car differently.
