@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img" aria-labelledby="t d">
+  <title id="t">Java Upgrade Radar upgrade plan</title>
+  <desc id="d">Java Upgrade Radar's plan for Apache Fineract (535,809 lines, Java 8-17, Spring Boot 2.7): Java 17 in 12.6 hours, Boot 2.7 clean-up in 18.5 hours, Boot 3 and Jakarta in 126.8 hours, Java 21 in 17.9 hours, 34 to 79 person-days in all. Checked against nine real migrations: 97.3% precision and 96.4% recall on four held-out projects.</desc>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .lbl  { fill: #6b6f7a; font-size: 10px; letter-spacing: 1.4px; font-weight: 700; }
+    .row  { fill: #1c1e24; font-size: 13px; }
+    .num  { fill: #1c1e24; font-size: 13px; text-anchor: end; }
+    .big  { fill: #1c1e24; font-size: 26px; font-weight: 800; }
+    .note { fill: #4f5562; font-size: 12px; }
+  </style>
+  <rect x="1" y="1" width="838" height="258" rx="14" fill="#ffffff" stroke="#d9dce3" stroke-width="2"/>
+  <path d="M1 15a14 14 0 0 1 14-14h810a14 14 0 0 1 14 14v32H1z" fill="#1f2a37"/>
+  <g class="sans">
+    <circle cx="36" cy="24" r="9" fill="none" stroke="#6db33f" stroke-width="2"/>
+    <circle cx="36" cy="24" r="4" fill="none" stroke="#6db33f" stroke-width="2"/>
+    <line x1="36" y1="24" x2="44" y2="17" stroke="#f89820" stroke-width="2" stroke-linecap="round"/>
+    <text x="56" y="31" fill="#ffffff" font-size="15" font-weight="800" letter-spacing="2.5">UPGRADE PLAN · JAVA UPGRADE RADAR</text>
+    <text x="812" y="31" fill="#b9c4d0" font-size="12" font-weight="700" letter-spacing="1.5" text-anchor="end">JAVA 17/21 · SPRING BOOT 3</text>
+
+    <text x="30" y="76" class="lbl">APACHE FINERACT · 536K LINES · BOOT 2.7</text>
+    <g class="mono">
+      <text x="30" y="104" class="row">1 Java 17</text>
+      <rect x="150" y="93" width="20" height="14" rx="3" fill="#f89820"/>
+      <text x="440" y="104" class="num">12.6 h</text>
+      <text x="30" y="128" class="row">2 Boot 2.7</text>
+      <rect x="150" y="117" width="29" height="14" rx="3" fill="#8fbf5f"/>
+      <text x="440" y="128" class="num">18.5 h</text>
+      <text x="30" y="152" class="row">3 Boot 3</text>
+      <rect x="150" y="141" width="200" height="14" rx="3" fill="#4d8f2a"/>
+      <text x="440" y="152" class="num">126.8 h</text>
+      <text x="30" y="176" class="row">4 Java 21</text>
+      <rect x="150" y="165" width="28" height="14" rx="3" fill="#c96f10"/>
+      <text x="440" y="176" class="num">17.9 h</text>
+      <line x1="30" y1="190" x2="440" y2="190" stroke="#1c1e24" stroke-width="1.5"/>
+      <text x="30" y="212" class="row" font-weight="700">With testing</text><text x="440" y="212" class="num" font-weight="700">34-79 days</text>
+    </g>
+    <text x="30" y="240" class="note">29 blockers, 3,560 required changes in 744 files, module by module.</text>
+
+    <line x1="476" y1="64" x2="476" y2="244" stroke="#d9dce3" stroke-width="2" stroke-dasharray="6 6"/>
+
+    <text x="500" y="76" class="lbl">VS. 4 HELD-OUT REAL MIGRATIONS</text>
+    <text x="500" y="108" class="big">97.3%</text>
+    <text x="600" y="100" class="note">of the files it names</text>
+    <text x="600" y="115" class="note">really changed</text>
+    <text x="500" y="152" class="big">96.4%</text>
+    <text x="600" y="144" class="note">of the changed files</text>
+    <text x="600" y="159" class="note">it named in advance</text>
+    <text x="500" y="196" class="lbl">RUNS IN YOUR BROWSER</text>
+    <text x="500" y="218" class="note">Code never leaves the page: the analyser</text>
+    <text x="500" y="234" class="note">is compiled to JavaScript with TeaVM.</text>
+  </g>
+</svg>

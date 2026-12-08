@@ -52,6 +52,13 @@ Off the clock I'm reading, [writing on Medium](https://medium.com/@nehakaramchan
 
 <br>
 
+<a href="https://github.com/n3h4a/java-upgrade-radar"><img src="assets/java-upgrade-radar-plan.svg" width="100%" alt="Java Upgrade Radar upgrade plan for Apache Fineract: Java 17, Boot 2.7, Boot 3 and Java 21 phases, 34-79 person-days; 97.3% precision and 96.4% recall against four held-out real migrations"></a>
+
+**[Java Upgrade Radar](https://github.com/n3h4a/java-upgrade-radar)** reads a Java / Spring codebase and says what breaks on the way to Java 17/21 and Spring Boot 3, how long that will take, and in what order to do it: phase by phase, libraries before the services that use them. It covers `javax` to `jakarta`, Spring Security 6, Hibernate 6, removed Boot properties, third-party libraries with no Boot 3 line, removed JDK APIs, Dockerfiles and CI. To check it, I ran it on nine open-source projects just before their real Boot 3 migrations and compared its list with the files they actually changed: **97.3%** precision and **96.4%** recall on the four I held out. Try it on a real project or your own in the [**live demo**](https://n3h4a.github.io/java-upgrade-radar/); the analyser runs in the browser, so no code is uploaded.
+<br><sub>Java 21 · zero runtime dependencies · Maven & Gradle · OpenRewrite recipes · SARIF · TeaVM · GitHub Actions · <a href="https://github.com/n3h4a/java-upgrade-radar/blob/main/docs/EVALUATION.md">evaluation</a> · <a href="https://github.com/n3h4a/java-upgrade-radar/blob/main/docs/RULES.md">rules</a></sub>
+
+<br>
+
 <a href="https://n3h4a.github.io/listing-trust-score/"><img src="assets/trust-score-certificate.svg" width="100%" alt="Listing inspection certificate: trained on 4,340 CarDekho listings, 15.2% median price error, R² 0.895, 65 tests; a clean listing scores 100, a phantom listing 0"></a>
 
 **[Listing Trust Score](https://github.com/n3h4a/listing-trust-score)** gives every used-car listing a score out of 100 the moment it's posted, and says why. It checks the asking price against a fair-price model trained on 4,340 real CarDekho listings, whether the odometer fits the car's age, whether another dealer already lists the same registration, and whether the RC is there. Across the dataset, Trustmark dealers' listings were flagged **0%** of the time, against **6.1%** for individual sellers. Try it in the [**live demo**](https://n3h4a.github.io/listing-trust-score/): the browser version runs the same model as the Java service, and a build check fails if the two ever price a car differently.
